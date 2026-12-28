@@ -1,0 +1,23 @@
+[package]
+name = "mariadb"
+display_name = "MariaDB Server"
+version = "13.1.2"
+vendor = "MariaDB Foundation"
+platform = "windows-x86_64"
+
+[download]
+url = "https://downloads.mariadb.org/rest-api/mariadb/13.1.2/mariadb-13.1.2-winx64.zip"
+filename = "mariadb-13.1.2-winx64.zip"
+format = "zip"
+sha256 = "199c17101936a5802731b3268e36a57c479c0c6eef0c85494a53c8668047ff90"
+
+[install]
+destination = "bin/mariadb"
+strip_components = 1
+
+[executable]
+server = "bin/mariadbd.exe"
+
+[service]
+adapter = "mysql"
+default_port = 3306

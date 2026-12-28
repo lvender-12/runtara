@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026.12.27",
+  "packages": [
+    { "id": "apache", "manifest": "packages/apache/manifest.json" },
+    { "id": "mysql", "manifest": "packages/mysql/manifest.json" },
+    { "id": "mariadb", "manifest": "packages/mariadb/manifest.json" },
+    { "id": "redis", "manifest": "packages/redis/manifest.json" },
+    { "id": "php", "manifest": "packages/php/manifest.json" },
+    { "id": "postgresql", "manifest": "packages/postgresql/manifest.json" },
+    { "id": "node", "manifest": "packages/node/manifest.json" }
+  ],
+  "tools": [
+    { "id": "phpmyadmin", "manifest": "tools/phpmyadmin/manifest.json" },
+    { "id": "composer", "manifest": "tools/composer/manifest.json" },
+    { "id": "adminer", "manifest": "tools/adminer/manifest.json" }
+  ]
+}

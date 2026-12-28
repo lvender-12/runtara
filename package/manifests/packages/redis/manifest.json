@@ -1,0 +1,13 @@
+{
+  "id": "redis",
+  "name": "Redis",
+  "description": "Redis in-memory database and cache for Windows development.",
+  "type": "package",
+  "category": "database",
+  "default_version": "8.12.2",
+  "versions": [
+    { "version": "8.12.2", "manifest": "packages/redis/versions/8.12.2.json", "channel": "stable" },
+    { "version": "8.12.1", "manifest": "packages/redis/versions/8.12.1.json", "channel": "stable" },
+    { "version": "8.12.0", "manifest": "packages/redis/versions/8.12.0.json", "channel": "stable" }
+  ]
+}

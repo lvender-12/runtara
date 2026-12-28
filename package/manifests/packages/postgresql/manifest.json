@@ -1,0 +1,15 @@
+{
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "description": "PostgreSQL database server for Windows (EDB binaries). Data is stored under data/postgresql and is kept when the runtime is removed.",
+  "type": "package",
+  "category": "database",
+  "default_version": "17.12-1",
+  "versions": [
+    {
+      "version": "17.12-1",
+      "manifest": "packages/postgresql/versions/17.12-1.json",
+      "channel": "stable"
+    }
+  ]
+}

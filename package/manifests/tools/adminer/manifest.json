@@ -1,0 +1,1 @@
+{"id":"adminer","name":"Adminer","description":"Database management tool delivered as a standalone PHP file.","type":"tool","category":"database","default_version":"6.3.4","versions":[{"version":"6.3.4","manifest":"tools/adminer/versions/6.3.4.json","channel":"stable"}]}

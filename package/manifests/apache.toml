@@ -1,0 +1,23 @@
+[package]
+name = "apache"
+display_name = "Apache HTTP Server"
+version = "2.4.72-261209"
+vendor = "Apache Lounge"
+platform = "windows-x86_64"
+
+[download]
+url = "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip"
+filename = "httpd-2.4.72-261209-Win64-VS18.zip"
+format = "zip"
+sha256 = "12940ba85884332b3cbf6c0e3b03dd74819087df6bc42032b4105b7d847c61a2"
+
+[install]
+destination = "bin/apache"
+strip_components = 1
+
+[executable]
+server = "bin/httpd.exe"
+
+[service]
+adapter = "apache"
+default_port = 80

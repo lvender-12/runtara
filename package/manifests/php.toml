@@ -1,0 +1,23 @@
+[package]
+name = "php"
+display_name = "PHP"
+version = "8.6.1"
+vendor = "The PHP Group"
+platform = "windows-x86_64"
+
+[download]
+url = "https://downloads.php.net/~windows/releases/archives/php-8.6.1-Win32-vs18-x64.zip"
+filename = "php-8.6.1-Win32-vs18-x64.zip"
+format = "zip"
+sha256 = "b58fccc4c81ef0e147a8e25f737a37911febdb8ace76408d3f0c867d849256a6"
+
+[install]
+destination = "bin/php"
+strip_components = 0
+
+[executable]
+server = "php-cgi.exe"
+
+[service]
+adapter = "fastcgi"
+default_port = 9000

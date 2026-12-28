@@ -1,0 +1,1 @@
+{"id":"mysql","name":"MySQL Community Server","description":"Oracle MySQL database server.","type":"package","category":"database","default_version":"9.7.4.1","versions":[{"version":"9.7.4.1","manifest":"packages/mysql/versions/9.7.4.1.json","channel":"stable"},{"version":"9.7.2","manifest":"packages/mysql/versions/9.7.2.json","channel":"stable"}]}

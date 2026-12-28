@@ -1,0 +1,15 @@
+{
+  "id": "node",
+  "name": "Node.js",
+  "description": "Node.js JavaScript runtime for Windows. Select a version per project; Node is not started as a background service.",
+  "type": "package",
+  "category": "runtime",
+  "default_version": "22.12.0",
+  "versions": [
+    {
+      "version": "22.12.0",
+      "manifest": "packages/node/versions/22.12.0.json",
+      "channel": "lts"
+    }
+  ]
+}

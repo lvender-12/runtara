@@ -1,0 +1,1 @@
+{"id":"phpmyadmin","name":"phpMyAdmin","description":"Web interface for MySQL and MariaDB administration.","type":"tool","category":"database","default_version":"5.2.3","versions":[{"version":"5.2.3","manifest":"tools/phpmyadmin/versions/5.2.3.json","channel":"stable"}]}

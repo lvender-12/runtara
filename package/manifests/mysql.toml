@@ -1,0 +1,23 @@
+[package]
+name = "mysql"
+display_name = "MySQL Community Server"
+version = "9.7.4.1"
+vendor = "Oracle"
+platform = "windows-x86_64"
+
+[download]
+url = "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4.1-winx64.zip"
+filename = "mysql-9.7.4.1-winx64.zip"
+format = "zip"
+sha256 = "unverified"
+
+[install]
+destination = "bin/mysql"
+strip_components = 1
+
+[executable]
+server = "bin/mysqld.exe"
+
+[service]
+adapter = "mysql"
+default_port = 3306

@@ -1,0 +1,47 @@
+# Rust build output
+/target/
+**/target/
+
+# Downloaded runtimes, packages, and runtime data
+/runtimes/
+/runtime-data/
+/downloads/
+/bin/
+/tools/
+/data/
+/config/
+/logs/
+/cache/
+*.download
+*.partial
+*.part
+
+# Logs and local configuration
+*.log
+*.log.*
+*.local.toml
+*.local.json
+.env
+.env.*
+!.env.example
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+/installer/Runtara-Setup.exe
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~

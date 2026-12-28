@@ -1,0 +1,15 @@
+{
+  "version": "8.12.2",
+  "channel": "stable",
+  "download": {
+    "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.2/Redis-8.12.2-Windows-x64-msys2-with-Service.zip",
+    "sha256": "c496bffc8a32a75242888f9c184dc214c41bfc38ccdfa18020837295af59230a",
+    "filename": "Redis-8.12.2-Windows-x64-msys2-with-Service.zip",
+    "format": "zip"
+  },
+  "platform": { "operating_system": "windows", "architecture": "x86_64" },
+  "install": { "directory": "bin/redis", "strip_components": 0, "method": "archive" },
+  "dependencies": [],
+  "environment": {},
+  "configuration": { "service": { "adapter": "redis", "default_port": 6379 }, "executable": "RedisService.exe" }
+}

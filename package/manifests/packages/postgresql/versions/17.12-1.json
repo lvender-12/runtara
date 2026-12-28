@@ -1,0 +1,31 @@
+{
+  "version": "17.12-1",
+  "channel": "stable",
+  "download": {
+    "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-1-windows-x64-binaries.zip",
+    "sha256": "unverified",
+    "filename": "postgresql-17.12-1-windows-x64-binaries.zip",
+    "format": "zip"
+  },
+  "platform": {
+    "operating_system": "windows",
+    "architecture": "x86_64"
+  },
+  "install": {
+    "directory": "bin/postgresql",
+    "strip_components": 1,
+    "method": "archive"
+  },
+  "dependencies": [],
+  "environment": {},
+  "configuration": {
+    "service": {
+      "adapter": "postgresql",
+      "default_port": 5432
+    },
+    "executable": "bin/postgres.exe",
+    "license": "PostgreSQL License",
+    "source": "https://www.enterprisedb.com/download-postgresql-binaries",
+    "notes": "Download URL is the official EDB Windows x64 binaries zip. SHA-256 is marked unverified until a published hash from EDB or another trusted source is confirmed. Data directory is data/postgresql and is not deleted on remove."
+  }
+}
