@@ -376,7 +376,10 @@ pub fn ensure_adminer_route(
         ("proxy_fcgi_module", "mod_proxy_fcgi.so"),
     ] {
         let active = format!("LoadModule {module} ");
-        if text.lines().any(|line| line.trim_start().starts_with(&active)) {
+        if text
+            .lines()
+            .any(|line| line.trim_start().starts_with(&active))
+        {
             continue;
         }
         if !apache.install_dir.join("modules").join(file).is_file() {
@@ -434,7 +437,10 @@ RedirectMatch ^/adminer$ /adminer/
         text.push_str(&format!("\n{block}\n"));
         changed = true;
     }
-    if !text.lines().any(|line| line.trim() == "ProxyFCGIBackendType GENERIC") {
+    if !text
+        .lines()
+        .any(|line| line.trim() == "ProxyFCGIBackendType GENERIC")
+    {
         text.push_str("\nProxyFCGIBackendType GENERIC\n");
         changed = true;
     }

@@ -4,9 +4,7 @@ use gpui::{App, AppContext, Bounds, TaskExt, WindowBounds, WindowOptions, px, si
 use gpui_platform::application;
 use tokio::runtime::Builder;
 
-use crate::{
-    core::state::AppState, process::manager::ProcessManager, ui::dashboard::Dashboard,
-};
+use crate::{core::state::AppState, process::manager::ProcessManager, ui::dashboard::Dashboard};
 
 pub fn run() {
     let tokio_runtime = Builder::new_multi_thread()

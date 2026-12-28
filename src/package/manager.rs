@@ -623,13 +623,19 @@ pub async fn install_catalog_version(
             return Ok(package);
         }
         if destination.is_dir() {
-            tokio::fs::remove_dir_all(&destination)
-                .await
-                .map_err(|e| format!("could not clear incomplete install at {}: {e}", destination.display()))?;
+            tokio::fs::remove_dir_all(&destination).await.map_err(|e| {
+                format!(
+                    "could not clear incomplete install at {}: {e}",
+                    destination.display()
+                )
+            })?;
         } else {
-            tokio::fs::remove_file(&destination)
-                .await
-                .map_err(|e| format!("could not clear incomplete install at {}: {e}", destination.display()))?;
+            tokio::fs::remove_file(&destination).await.map_err(|e| {
+                format!(
+                    "could not clear incomplete install at {}: {e}",
+                    destination.display()
+                )
+            })?;
         }
     }
     let downloads = root.join("downloads");
@@ -695,10 +701,8 @@ pub async fn install_catalog_version(
             .insert(format!("{id}@{}", package.version), package.clone());
         persist_registry(&registry).await?;
         if id == "adminer"
-            && let (Ok(apache), Ok(php)) = (
-                service_launch_spec("apache"),
-                service_launch_spec("php"),
-            )
+            && let (Ok(apache), Ok(php)) =
+                (service_launch_spec("apache"), service_launch_spec("php"))
         {
             let _ = crate::tools::manager::ensure_adminer_route(&apache, php.default_port);
         }

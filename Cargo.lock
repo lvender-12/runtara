@@ -4200,7 +4200,7 @@ dependencies = [
 
 [[package]]
 name = "runtara"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "embed-resource",
  "futures-util",

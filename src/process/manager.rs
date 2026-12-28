@@ -256,9 +256,7 @@ impl ProcessManager {
     /// stop Apache/MySQL/PHP process trees. Call this with the Tokio runtime
     /// still alive before dropping services.
     pub fn shutdown_blocking(&self, runtime: &tokio::runtime::Runtime, timeout: Duration) {
-        match runtime.block_on(async {
-            tokio::time::timeout(timeout, self.stop_all()).await
-        }) {
+        match runtime.block_on(async { tokio::time::timeout(timeout, self.stop_all()).await }) {
             Ok(Ok(())) => {}
             Ok(Err(error)) => {
                 eprintln!("could not stop all services during shutdown: {error}");
